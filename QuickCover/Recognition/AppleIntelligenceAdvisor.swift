@@ -106,12 +106,12 @@ enum AppleIntelligenceAdvisor {
     }
 
     private static let labeledValuePattern = try! NSRegularExpression(
-        pattern: #"(?:姓名|收货人|收件人|联系人|寄件人|持卡人|户名|地址|住址|收货地址|详细地址|公司|单位|学校|微信号|微信|账号|账户|户号|订单号|单号|运单号|快递单号|流水号|车牌|密码|验证码|余额|实付|金额|工资|薪资|Name|Recipient|Contact|Address|Company|Account|Username|Order\s*(?:No|ID|#)|Tracking|License\s*Plate)\s*[:：#]?\s*\S{2,}"#,
+        pattern: #"(?:姓名|收货人|收件人|联系人|寄件人|持卡人|户名|地址|住址|收货地址|详细地址|公司|单位|学校|微信号|微信|账号|账户|户号|订单号|单号|运单号|快递单号|流水号|车牌|密码|验证码|余额|实付|金额|工资|薪资|收貨人|聯絡人|聯繫人|戶名|收貨地址|收件地址|詳細地址|通訊地址|戶籍地址|單位|學校|統一編號|統編|帳號|帳戶|賬號|戶號|訂單編號|訂單號|單號|運單號|物流單號|交易序號|車牌號碼|車號|密碼|驗證碼|餘額|實付|金額|薪資|薪水|身分證字號|護照號碼|健保卡號|出生日期|生日|LINE\s*ID|Name|Recipient|Contact|Address|Company|Account|Username|Order\s*(?:No|ID|#)|Tracking|License\s*Plate)\s*[:：#]?\s*\S{2,}"#,
         options: [.caseInsensitive]
     )
 
     private static let streetAddressPattern = try! NSRegularExpression(
-        pattern: #"[\u4e00-\u9fff]{2,}(?:省|市|区|县)[\u4e00-\u9fff0-9A-Za-z\s\-]{2,}(?:路|街|道|巷|弄|号|栋|幢|室|楼|园|村)"#,
+        pattern: #"[\u4e00-\u9fff]{2,}(?:省|市|区|县|區|縣|鄉|鎮)[\u4e00-\u9fff0-9A-Za-z\s\-]{2,}(?:路|街|道|巷|弄|号|栋|幢|室|楼|园|村|號|棟|樓|園|里|段)"#,
         options: []
     )
 

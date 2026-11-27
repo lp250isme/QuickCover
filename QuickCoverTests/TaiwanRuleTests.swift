@@ -38,4 +38,21 @@ struct TaiwanRuleTests {
         #expect(rules("身份证号 11010119900307777X") == [.idNumber])
         #expect(rules("京A12345") == [.plate])
     }
+
+    @Test
+    func traditionalLabelsAndTaiwanAddresses() {
+        let lines = [
+            "聯絡人：王小明",
+            "收件地址：台北市大安區忠孝東路四段1號5樓",
+            "統一編號 12345678",
+            "訂單編號：TW20261128",
+            "帳號 kv_test_01",
+            "新北市板橋區文化路一段188巷",
+            "今天天氣很好",
+            "共 3 件，合計 128 元",
+        ]
+        #expect(AppleIntelligenceAdvisor.contextualSensitiveIndices(in: lines) == [0, 1, 2, 3, 4, 5])
+        // Simplified labels still work.
+        #expect(AppleIntelligenceAdvisor.contextualSensitiveIndices(in: ["联系人：张三", "北京市朝阳区建国路88号"]) == [0, 1])
+    }
 }
