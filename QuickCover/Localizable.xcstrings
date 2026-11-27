@@ -1159,7 +1159,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "圖片裡所有的字都遮，不只是手機號碼這類。"
+            "value": "把文字都遮上，不只是手機號碼這類。"
           }
         }
       }
@@ -2242,7 +2242,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "基於 iOS 26+ 端側 FoundationModels 模型，對截圖中的 OCR 文字進行本地語意判別，自動補齊常規規則容易遺漏的姓名、收貨地址、單位/學校、訂單號、車牌與金額等隱私資訊。"
+            "value": "採用 iOS 26+ 裝置端 FoundationModels 模型，在本機判讀螢幕快照中 OCR 文字的語意，自動補上一般規則容易漏掉的姓名、收件地址、公司／學校、訂單編號、車牌與金額等隱私資訊。"
           }
         }
       }
@@ -2266,7 +2266,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "100% 端側離線推論，文字與圖片永不上傳雲端"
+            "value": "100% 裝置端離線推論，文字與圖片絕不上傳雲端"
           }
         }
       }
@@ -2290,7 +2290,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "未開啟 Apple Intelligence 時自動回退至本機上下文引擎"
+            "value": "沒開啟 Apple Intelligence 時，自動改用本機上下文引擎"
           }
         }
       }
@@ -2314,7 +2314,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "端側語意識別姓名、地址、公司與訂單號"
+            "value": "在裝置端辨識姓名、地址、公司與訂單編號"
           }
         }
       }
@@ -2338,7 +2338,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apple Intelligence 語意識別"
+            "value": "Apple Intelligence 語意辨識"
           }
         }
       }
@@ -2362,7 +2362,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "嚴格僅從遮擋區外緣四向取樣，結合滑動中值去滲色與逆距離插值重建背景，不讀取內部任何像素，既保證零字跡殘留，又能在漸層卡片、聊天氣泡與文件背景上平滑過渡。"
+            "value": "只從遮蓋區外緣四個方向取樣，結合滑動中位數去溢色與反距離插值重建背景，完全不讀取區內像素，確保不殘留字跡，也能在漸層卡片、聊天泡泡與文件背景上自然銜接。"
           }
         }
       }
@@ -2386,7 +2386,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "絕不讀取遮擋區內部像素，徹底杜絕字跡殘留"
+            "value": "絕不讀取遮蓋區內的像素，徹底杜絕字跡殘留"
           }
         }
       }
@@ -2434,7 +2434,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "四向邊界插值無痕消除與星光粒子消散動效"
+            "value": "四向邊緣插值無痕消除，搭配星光粒子消散動畫"
           }
         }
       }
@@ -2482,7 +2482,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "秒遮不設帳號、不連伺服器、不收集任何統計與當機資料。匯出時產生全新 PNG 或 JPEG 圖片，預設剝離 GPS 拍攝地點與裝置型號等中繼資料，絕不改動相簿原圖。"
+            "value": "秒遮不用帳號、不連伺服器、不收集任何統計與當機資料。匯出時產生全新的 PNG 或 JPEG 圖片，預設移除 GPS 拍攝地點與裝置型號等中繼資料，絕不更動相簿裡的原圖。"
           }
         }
       }
@@ -2530,7 +2530,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "非破壞性匯出，始終保留你的原始照片"
+            "value": "非破壞性匯出，一律保留你的原始照片"
           }
         }
       }
@@ -2554,7 +2554,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "無伺服器零上傳，預設剝離位置與裝置 EXIF 資訊"
+            "value": "不經伺服器、零上傳，預設移除位置與裝置 EXIF 資訊"
           }
         }
       }
@@ -2578,7 +2578,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "純離線與去定位匯出"
+            "value": "純離線與移除位置匯出"
           }
         }
       }
@@ -2602,7 +2602,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "在馬賽克、45° 斜條、魔術消除、純色、模糊與表情貼紙間無縫切換。支援為馬賽克、斜條與純色自訂 12 款精選色或原生全色譜顏色，並內建 4 大分類 48+ 精選表情及系統鍵盤任意輸入。"
+            "value": "在馬賽克、45° 斜條、魔術消除、純色、模糊與表情貼圖間無縫切換。馬賽克、斜條與純色可挑 12 款精選色或系統全色盤，並內建 4 大類 48+ 款精選表情符號，也能用系統鍵盤輸入任何表情。"
           }
         }
       }
@@ -2626,7 +2626,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "樣式預覽徽章隨顏色、粒度與表情即時聯動更新"
+            "value": "樣式預覽標章隨顏色、顆粒大小與表情即時更新"
           }
         }
       }
@@ -2650,7 +2650,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "支援最近使用紀錄與系統表情鍵盤自由輸入"
+            "value": "支援最近使用紀錄，也能用系統表情鍵盤自由輸入"
           }
         }
       }
@@ -2674,7 +2674,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "6 種遮擋樣式、12 款配色、全色譜取色器與分類貼紙"
+            "value": "6 種遮蓋樣式、12 款配色、全色盤取色器與分類貼圖"
           }
         }
       }
@@ -2722,7 +2722,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "可疊加自訂斜向防盜浮水印，即時預覽文字、透明度與密度；支援最近截圖快速匯入、相簿、檔案、剪貼簿貼上，以及原生 VisionKit 文件掃描器拍攝證件與票據。"
+            "value": "可疊上自訂斜向防盜浮水印，即時預覽文字、透明度與疏密；支援快速匯入最近的螢幕快照、相簿、檔案、剪貼簿貼上，以及用系統 VisionKit 文件掃描器拍攝證件與單據。"
           }
         }
       }
@@ -2746,7 +2746,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "浮水印即時預覽疊加，輕鬆防範證件與截圖遭盜用"
+            "value": "浮水印即時預覽疊加，輕鬆防止證件與螢幕快照遭盜用"
           }
         }
       }
@@ -2842,7 +2842,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "採用系統原生 Vision 框架，支援簡體中文、繁體中文與英文混合識別，開啟截圖即可自動框出人臉、手機號碼、身分證字號、銀行卡號、Email、網址、IP 位址、QR Code 與條碼。"
+            "value": "採用系統原生 Vision 框架，支援簡體中文、繁體中文與英文混合辨識，打開螢幕快照就自動框出人臉、手機號碼、身分證字號、銀行卡號、Email、網址、IP 位址、QR Code 與條碼。"
           }
         }
       }
@@ -2866,7 +2866,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "開啟即載入最近一張截圖並自動完成遮擋"
+            "value": "一打開就載入最近一張螢幕快照並自動遮好"
           }
         }
       }
@@ -2890,7 +2890,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "支援點擊未遮文字快速加遮與帶尺寸提示的手動拉框"
+            "value": "點一下未遮的文字就能加遮，手動框選附尺寸提示"
           }
         }
       }
@@ -2914,7 +2914,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "開屏自動找人臉、敏感號碼、QR Code 與條碼"
+            "value": "一打開就自動找人臉、敏感號碼、QR Code 與條碼"
           }
         }
       }
@@ -2938,7 +2938,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vision 自動識別"
+            "value": "Vision 自動辨識"
           }
         }
       }
@@ -2962,7 +2962,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "了解更多"
+            "value": "瞭解更多"
           }
         }
       }
@@ -2986,7 +2986,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "你的所有圖片嚴格留在本地手機上。視覺識別、Apple Intelligence 語意掃描與打碼算圖全部在端側完成，飛航模式也能正常使用。"
+            "value": "你的圖片全都只留在手機上。影像辨識、Apple Intelligence 語意掃描與遮蓋算圖全部在裝置端完成，飛航模式也能正常使用。"
           }
         }
       }
@@ -3010,7 +3010,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "開源與技術說明"
+            "value": "開放原始碼與技術說明"
           }
         }
       }
@@ -3058,7 +3058,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "秒遮完全基於 Apple 原生系統框架（SwiftUI、Vision、FoundationModels、VisionKit、PhotosUI、CoreGraphics）建構，不包含任何第三方執行階段依賴。"
+            "value": "秒遮完全以 Apple 原生系統框架（SwiftUI、Vision、FoundationModels、VisionKit、PhotosUI、CoreGraphics）打造，不含任何第三方執行階段相依套件。"
           }
         }
       }
@@ -3082,7 +3082,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "版本發佈與更新日誌"
+            "value": "版本發布與更新紀錄"
           }
         }
       }
@@ -3106,7 +3106,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "查看歷史版本更新說明與最新安裝包"
+            "value": "查看歷來版本的更新說明與最新安裝檔"
           }
         }
       }
@@ -3130,7 +3130,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "iOS 26/27 尚未向第三方開放系統「照片」Clean Up 生成式像素補圖模型。秒遮的「魔術消除」採用端側四向邊界逆距離插值與防滲色中值濾波，絕不讀取遮擋區內部像素，確保無字跡殘留。"
+            "value": "iOS 26/27 尚未對第三方開放「照片」App「清除」工具的生成式補圖模型。秒遮的「魔術消除」採用裝置端四向邊緣反距離插值與防溢色中位數濾波，絕不讀取遮蓋區內的像素，確保不殘留字跡。"
           }
         }
       }
@@ -3154,7 +3154,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "架構與依賴"
+            "value": "架構與相依套件"
           }
         }
       }
@@ -3226,7 +3226,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "秒遮是一款基於 iOS 原生 Liquid Glass 打造的端側隱私打碼應用，結合 Vision 視覺識別、Apple Intelligence 端側語意掃描、6 種可配色遮擋樣式與 48+ 表情貼紙、魔術消除、防盜浮水印及無痕隱私匯出。"
+            "value": "秒遮是一款以 iOS 原生 Liquid Glass 打造、在裝置端運作的隱私遮蓋 App，結合 Vision 影像辨識、Apple Intelligence 裝置端語意掃描、6 種可配色的遮蓋樣式與 48+ 款表情貼圖、魔術消除、防盜浮水印，以及不留痕跡的隱私匯出。"
           }
         }
       }
@@ -3250,7 +3250,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "採用純 Swift 6 與 SwiftUI 建構，零第三方依賴。識別與算圖全程在手機本地完成，飛航模式也能放心使用。"
+            "value": "以純 Swift 6 與 SwiftUI 打造，不用任何第三方套件。辨識與算圖全程在手機上完成，飛航模式也能放心使用。"
           }
         }
       }
@@ -3274,7 +3274,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "所有圖片讀取、人臉/文字/條碼識別與遮擋算圖 100% 在本機完成，秒遮絕不將任何截圖或照片上傳至外部伺服器。"
+            "value": "所有圖片讀取、人臉／文字／條碼辨識與遮蓋算圖 100% 在本機完成，秒遮絕不把任何螢幕快照或照片上傳到外部伺服器。"
           }
         }
       }
@@ -3298,7 +3298,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "觸發 Apple Intelligence 語意掃描時，文字分析嚴格透過本機端側 FoundationModels 或本地規則引擎完成，全程零網路請求。"
+            "value": "使用 Apple Intelligence 語意掃描時，文字分析只透過本機的 FoundationModels 或本機規則引擎完成，全程不發出任何網路請求。"
           }
         }
       }
@@ -3346,7 +3346,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "匯出時預設開啟「移除位置資訊」，自動清除 GPS 拍攝地點與裝置中繼資料，防止分享圖片時意外洩露定位隱私。"
+            "value": "匯出時預設開啟「移除位置資訊」，自動清除 GPS 拍攝地點與裝置中繼資料，避免分享圖片時不小心洩漏位置。"
           }
         }
       }
@@ -3370,7 +3370,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "秒遮不收集任何行為統計、當機追蹤或廣告識別碼，無需註冊登入，真正開箱即用。"
+            "value": "秒遮不收集任何使用統計、當機追蹤或廣告識別碼，不需註冊登入，裝好就能用。"
           }
         }
       }
@@ -3418,7 +3418,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "聯繫與關注"
+            "value": "聯絡與追蹤"
           }
         }
       }
@@ -3466,7 +3466,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "隱私與許可"
+            "value": "隱私與授權"
           }
         }
       }
@@ -3538,7 +3538,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "特別鳴謝"
+            "value": "特別感謝"
           }
         }
       }
@@ -3586,7 +3586,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "透過電子郵件聯繫開發者"
+            "value": "用電子郵件聯絡開發者"
           }
         }
       }
@@ -3682,7 +3682,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "端側隱私打碼與魔術消除"
+            "value": "裝置端隱私遮蓋與魔術消除"
           }
         }
       }
@@ -3706,7 +3706,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "端側 Apple Intelligence 語意隱私識別引擎"
+            "value": "裝置端 Apple Intelligence 語意隱私辨識引擎"
           }
         }
       }
@@ -3730,7 +3730,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "專案初始鷹架與合成基線測試框架"
+            "value": "專案初始架構與合成基準測試框架"
           }
         }
       }
@@ -3778,7 +3778,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "iOS 26/27 原生液態玻璃介面與圖像算圖"
+            "value": "iOS 26/27 原生液態玻璃介面與影像算圖"
           }
         }
       }
@@ -3802,7 +3802,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "端側人臉、文字、條碼識別與文件掃描"
+            "value": "裝置端人臉、文字、條碼辨識與文件掃描"
           }
         }
       }
@@ -3873,7 +3873,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "已智慧補充遮擋 %lld 處"
+            "value": "已智慧補遮 %lld 處"
           }
         }
       }
@@ -4034,7 +4034,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "未發現額外隱私文字"
+            "value": "沒有找到其他隱私文字"
           }
         }
       }
@@ -4057,7 +4057,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "透過本機 Apple Intelligence 補充辨識姓名、住址、單號等隱私行。"
+            "value": "用本機 Apple Intelligence 補找姓名、地址、單號等含隱私的文字行。"
           }
         }
       }
@@ -4335,7 +4335,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "玫粉"
+            "value": "玫瑰粉"
           }
         }
       }
@@ -4500,7 +4500,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "未遮擋"
+            "value": "尚未遮蓋"
           }
         }
       }
@@ -4523,7 +4523,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "復位縮放"
+            "value": "重設縮放"
           }
         }
       }
@@ -4733,7 +4733,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "輸入任意系統表情…"
+            "value": "輸入任何表情符號…"
           }
         }
       }
@@ -4779,7 +4779,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "選擇表情貼紙"
+            "value": "選擇表情貼圖"
           }
         }
       }
@@ -4874,7 +4874,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "原格式"
+            "value": "原始格式"
           }
         }
       }
@@ -4944,7 +4944,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "已去定位"
+            "value": "已移除位置"
           }
         }
       }
@@ -5038,7 +5038,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "原圖解析度處理"
+            "value": "以原始解析度處理"
           }
         }
       }
@@ -5179,7 +5179,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "人臉、手機號、證件號與 QR Code 一鍵遮蓋。"
+            "value": "人臉、手機號碼、證件號碼與 QR Code 一鍵遮好。"
           }
         }
       }
@@ -5318,7 +5318,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "條碼/QR"
+            "value": "條碼／QR"
           }
         }
       }
@@ -5414,7 +5414,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "粗粒"
+            "value": "粗"
           }
         }
       }
@@ -5438,7 +5438,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "細膩"
+            "value": "細緻"
           }
         }
       }
@@ -5797,7 +5797,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "輸入用途說明，如僅限辦理某業務使用"
+            "value": "輸入用途說明，例如：僅限辦理某業務使用"
           }
         }
       }
@@ -5845,7 +5845,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "僅供實名認證使用，嚴禁影印他用"
+            "value": "僅供身分驗證使用，嚴禁影印他用"
           }
         }
       }
@@ -5869,7 +5869,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "僅限本次核驗有效"
+            "value": "僅限本次驗證有效"
           }
         }
       }
