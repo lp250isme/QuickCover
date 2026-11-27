@@ -823,7 +823,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "銀行卡號"
+            "value": "卡號"
           }
         }
       }
@@ -2290,7 +2290,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "沒開啟 Apple Intelligence 時，自動改用本機上下文引擎"
+            "value": "沒開啟 Apple Intelligence 時，自動改用本機規則引擎"
           }
         }
       }
@@ -2506,7 +2506,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "完全離線運作，開啟飛航模式也能正常識別與匯出"
+            "value": "完全離線運作，開啟飛航模式也能正常辨識與匯出"
           }
         }
       }
@@ -2602,7 +2602,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "在馬賽克、45° 斜條、魔術消除、純色、模糊與表情貼圖間無縫切換。馬賽克、斜條與純色可挑 12 款精選色或系統全色盤，並內建 4 大類 48+ 款精選表情符號，也能用系統鍵盤輸入任何表情。"
+            "value": "在馬賽克、45° 斜條、魔術消除、純色、模糊與表情貼圖間無縫切換。馬賽克、斜條與純色可挑 12 款精選色或系統調色盤，並內建 4 大類 48+ 款精選表情符號，也能用系統鍵盤輸入任何表情。"
           }
         }
       }
@@ -2674,7 +2674,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "6 種遮蓋樣式、12 款配色、全色盤取色器與分類貼圖"
+            "value": "6 種遮蓋樣式、12 款配色、調色盤取色器與分類貼圖"
           }
         }
       }
@@ -2842,7 +2842,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "採用系統原生 Vision 框架，支援簡體中文、繁體中文與英文混合辨識，打開螢幕快照就自動框出人臉、手機號碼、身分證字號、銀行卡號、Email、網址、IP 位址、QR Code 與條碼。"
+            "value": "採用系統原生 Vision 框架，支援簡體中文、繁體中文與英文混合辨識，打開螢幕快照就自動框出人臉、手機號碼、身分證字號、卡號、Email、網址、IP 位址、QR Code 與條碼。"
           }
         }
       }
@@ -4500,7 +4500,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "尚未遮蓋"
+            "value": "還沒遮"
           }
         }
       }
@@ -5225,7 +5225,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "支援馬賽克、斜條、隱身擦除、表情與證件浮水印。"
+            "value": "支援馬賽克、斜條、魔術消除、表情與防盜浮水印。"
           }
         }
       }
@@ -5893,7 +5893,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "僅供租屋簽約核驗使用"
+            "value": "僅供租屋簽約驗證使用"
           }
         }
       }

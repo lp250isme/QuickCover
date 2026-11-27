@@ -155,7 +155,7 @@
 | 4.5.01 | 人脸 | 人臉 | Face | 遮 |
 | 4.5.02 | 手机号 | 手機號碼 | Phone Number | 遮 |
 | 4.5.03 | 身份证号 | 身分證號碼 | ID Number | 遮 |
-| 4.5.04 | 银行卡号 | 銀行卡號 | Bank Card Number | 遮 |
+| 4.5.04 | 银行卡号 | 卡號 | Bank Card Number | 遮 |
 | 4.5.05 | 邮箱 | 電子郵件 | Email | 遮 |
 | 4.5.06 | 网址 | 網址 | Web Address | 遮 |
 | 4.5.07 | IP 地址 | IP 位址 | IP Address | 遮 |
