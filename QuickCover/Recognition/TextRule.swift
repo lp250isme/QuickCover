@@ -259,7 +259,11 @@ enum TextRuleMatcher {
         scan(urlPattern, v.folded, rule: .url, map: identity, tolerant: false)
         scan(ipv4Pattern, v.folded, rule: .ipv4, map: identity, tolerant: false)
         scan(referencePattern, v.folded, rule: .reference, map: identity, tolerant: false)
+        scan(twPhonePattern, v.digits, rule: .phone, map: v.digitsMap, tolerant: false)
+        scan(twIDPattern, v.digits, rule: .idNumber, map: v.digitsMap, tolerant: false)
+        scan(twPlatePattern, v.folded, rule: .plate, map: identity, tolerant: false)
         scan(phonePattern, v.tolerant, rule: .phone, map: v.digitsMap, tolerant: true)
+        scan(twPhonePattern, v.tolerant, rule: .phone, map: v.digitsMap, tolerant: true)
         scan(idPattern, v.tolerant, rule: .idNumber, map: v.digitsMap, tolerant: true)
         scan(bankPattern, v.tolerant, rule: .bankCard, map: v.digitsMap, tolerant: true)
 
@@ -721,6 +725,20 @@ enum TextRuleMatcher {
     /// suffix. The dot may be printed after the city letter or after the first character.
     private static let platePattern =
         try! NSRegularExpression(pattern: #"[京津沪渝冀晋辽吉黑苏浙皖闽赣鲁豫鄂湘粤桂琼川贵云藏陕甘青蒙新宁使领][A-Z][·\- ]?[A-Z0-9][·\- ]?[A-Z0-9]{4,5}[挂学警港澳]?(?![A-Z0-9])"#)
+
+    /// Taiwan mobile: 09 and eight digits, or 9 and eight after +886 / 886. Separators between the
+    /// digits are gone in the view it runs on, so "0912-345-678" and "+886 912 345 678" both count.
+    private static let twPhonePattern =
+        try! NSRegularExpression(pattern: #"(?<![0-9])(?:\+?8869|09)[0-9]{8}(?![0-9])"#)
+    /// Taiwan national ID and resident certificate (old and new): a letter, then 1/2 (citizen),
+    /// 8/9 (new resident certificate) or A-D (old one), then eight digits.
+    /// ponytail: shape only, no checksum; a near-miss still lands in `ref` anyway.
+    private static let twIDPattern =
+        try! NSRegularExpression(pattern: #"(?<![0-9A-Z])[A-Z][1289A-D][0-9]{8}(?![0-9A-Z])"#)
+    /// Taiwan plate, printed with a dash: ABC-1234, AB-1234, 1234-AB, ABC-123, 123-ABC, A1-2345 and
+    /// the reverse. A dash or code on either side ("QC-2026-8849102") makes it part of a longer code.
+    private static let twPlatePattern =
+        try! NSRegularExpression(pattern: #"(?<![0-9A-Z\-])(?:[A-Z]{2,3}-[0-9]{3,4}|[0-9]{3,4}-[A-Z]{2,3}|[A-Z][0-9]-[0-9]{4}|[0-9]{4}-[A-Z][0-9])(?![0-9A-Z\-])"#)
 
     /// What a reader prints for a plate's dot and for a province in its older spelling, one
     /// character each, so the plate text is put right before the pattern sees it and nothing else
